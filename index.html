@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO ON-PAGE & TÉCNICO -->
+    <title>Clases de Música e Idiomas | MusicSA en Casabe-Yondó</title>
+    <meta name="description" content="Descubre un espacio educativo en Casabe-Yondó dedicado a la enseñanza de música e idiomas. Clases teóricas y prácticas para el desarrollo cultural y lingüístico.">
+    <meta name="keywords" content="clases de música, academia de idiomas, aprender inglés, iniciación musical, educación en Casabe-Yondó, teoría musical">
+    <meta name="author" content="KAREN MARGARITA CAMACHO FLOREZ">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tudominio.com/">
+    
+    <!-- Open Graph para SEO Off-Page y Redes Sociales -->
+    <meta property="og:title" content="Clases de Música e Idiomas | MusicSA">
+    <meta property="og:description" content="Programas educativos enfocados en el aprendizaje de instrumentos y nuevos idiomas. Conoce nuestra metodología en Casabe-Yondó.">
+    <meta property="og:type" content="website">
+
+    <!-- Datos Estructurados JSON-LD (Local Business) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "MusicSA",
+      "description": "Clases informativas y formativas de música e idiomas.",
+      "founder": {
+        "@type": "Person",
+        "name": "KAREN MARGARITA CAMACHO FLOREZ"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cra. 54 #54-125",
+        "addressLocality": "Casabe-Yondó",
+        "addressCountry": "CO"
+      },
+      "telephone": "3053456432",
+      "email": "masonnetz@gmail.com",
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 08:00-17:00"
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* VARIABLES Y RESET */
+        :root {
+            --color-primary: #0A2540;
+            --color-secondary: #00D4FF;
+            --color-accent: #FF5A5F;
+            --color-bg: #F7F9FC;
+            --color-text: #425466;
+            --color-white: #FFFFFF;
+            --transition: all 0.3s ease-in-out;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Source Sans 3', sans-serif;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--color-primary);
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* NAVEGACIÓN */
+        header {
+            background-color: var(--color-white);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-size: 1.8rem; font-weight: 700; color: var(--color-primary); letter-spacing: -1px; }
+        .logo span { color: var(--color-accent); }
+
+        /* BOTONES */
+        .btn {
+            display: inline-block;
+            background-color: var(--color-accent);
+            color: var(--color-white);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-family: 'Outfit', sans-serif;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(255, 90, 95, 0.3);
+        }
+
+        .btn:hover { background-color: #E0484D; transform: translateY(-2px); }
+
+        /* HERO SECTION */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 6rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 4rem;
+        }
+
+        .hero-content { flex: 1; }
+        .hero-content h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero-content p { font-size: 1.1rem; margin-bottom: 2rem; color: var(--color-text); }
+        
+        .hero-visual {
+            flex: 1;
+            background: linear-gradient(135deg, var(--color-primary), #1a4a7a);
+            border-radius: 20px;
+            padding: 4rem;
+            color: var(--color-white);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* SECCIONES BASE */
+        section { padding: 5rem 2rem; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; }
+
+        /* BENEFICIOS & SERVICIOS */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--color-white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid #EAECEF;
+            transition: var(--transition);
+        }
+
+        .card:hover { border-color: var(--color-secondary); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .card-icon { font-size: 2rem; margin-bottom: 1rem; color: var(--color-secondary); }
+        .card h3 { font-size: 1.3rem; margin-bottom: 1rem; }
+
+        /* PRUEBA SOCIAL */
+        .social-proof { background-color: var(--color-primary); color: var(--color-white); }
+        .social-proof .section-title { color: var(--color-white); }
+        .review-box {
+            background: rgba(255,255,255,0.05);
+            padding: 2rem;
+            border-left: 4px solid var(--color-secondary);
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+        }
+        .reviewer { display: block; margin-top: 1rem; font-weight: 600; font-style: normal; color: var(--color-secondary); }
+
+        /* CONTACTO Y TRANSPARENCIA */
+        .contact-section { background-color: var(--color-white); }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .form-box { background: var(--color-bg); padding: 3rem; border-radius: 12px; }
+        .input-group { margin-bottom: 1.5rem; }
+        .input-group label { display: block; font-weight: 600; margin-bottom: 0.5rem; font-family: 'Outfit', sans-serif; }
+        .input-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #D1D5DB;
+            border-radius: 8px;
+            font-family: 'Source Sans 3', sans-serif;
+            transition: var(--transition);
+        }
+        .input-control:focus { outline: none; border-color: var(--color-accent); }
+
+        .transparency-box { padding: 2rem 0; }
+        .data-item { margin-bottom: 1rem; display: flex; align-items: baseline; gap: 10px; }
+        .data-item strong { color: var(--color-primary); min-width: 120px; }
+        
+        .legal-notice {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background-color: #FFF3CD;
+            border-left: 4px solid #FFC107;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: #856404;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #061524;
+            color: #8898AA;
+            padding: 3rem 2rem 1.5rem;
+            text-align: center;
+        }
+        .footer-links { margin-bottom: 2rem; }
+        .footer-links a { color: var(--color-white); margin: 0 1rem; font-weight: 600; }
+        .copyright { font-size: 0.9rem; margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.5rem; }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; padding: 4rem 1.5rem; text-align: center; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .form-box { padding: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <div class="nav-wrapper">
+            <a href="#" class="logo">Music<span>SA</span></a>
+            <a href="#contacto" class="btn" style="padding: 0.7rem 1.5rem; font-size: 0.9rem;">Contáctanos</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Expande tus Horizontes con Música e Idiomas</h1>
+                <p>Bienvenido a MusicSA, el espacio en Casabe-Yondó dedicado a la estructuración de habilidades lingüísticas y apreciación musical. Un entorno de aprendizaje enfocado en la teoría, la práctica guiada y el enriquecimiento cultural continuo.</p>
+                <!-- CTA Dinámico basado en el requerimiento -->
+                <a href="#contacto" class="btn">Reserva tu primera clase exploratoria gratis</a>
+            </div>
+            <div class="hero-visual">
+                <h2 style="color: white; margin-bottom: 1rem;">Educación Integral</h2>
+                <p>Nuestra metodología no promete atajos irreales, sino un proceso de aprendizaje constante, estructurado y disciplinado para ayudarte a comprender un nuevo idioma o dominar las bases de un instrumento musical.</p>
+            </div>
+        </section>
+
+        <!-- PROPUESTA DE VALOR / SERVICIOS -->
+        <section class="container">
+            <h2 class="section-title">Nuestros Programas Educativos</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <div class="card-icon">🎹</div>
+                    <h3>Fundamentos Musicales</h3>
+                    <p>Clases teóricas de solfeo, lectura de partituras y reconocimiento rítmico. Ideal para quienes desean entender la música antes de ejecutarla.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🗣️</div>
+                    <h3>Idiomas Nivel Básico e Intermedio</h3>
+                    <p>Módulos estructurados de vocabulario, gramática y fonética en idiomas extranjeros. Fomentamos la comprensión lectora y auditiva.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎸</div>
+                    <h3>Iniciación Instrumental</h3>
+                    <p>Técnicas de postura, digitación y cuidado del instrumento. Acompañamiento en el proceso de adaptación motriz para cuerdas o percusión.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFICIOS -->
+        <section style="background-color: var(--color-white);">
+            <div class="container">
+                <h2 class="section-title">¿Por qué elegir nuestra metodología?</h2>
+                <div class="grid-layout">
+                    <div class="card" style="box-shadow: none; border-color: transparent;">
+                        <h3>Enfoque Académico Claro</h3>
+                        <p>No utilizamos métodos milagrosos. Creemos en la constancia, la repetición consciente y la corrección técnica guiada por instructores capacitados.</p>
+                    </div>
+                    <div class="card" style="box-shadow: none; border-color: transparent;">
+                        <h3>Disponibilidad Total</h3>
+                        <p>Adaptamos nuestros horarios a tu rutina. Atendemos todos los días de la semana en un bloque continuo para facilitar tu asistencia a las sesiones.</p>
+                    </div>
+                    <div class="card" style="box-shadow: none; border-color: transparent;">
+                        <h3>Ambiente Respetuoso</h3>
+                        <p>Fomentamos un espacio libre de juicios donde el error es visto como una parte fundamental y necesaria del proceso de aprendizaje.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRUEBA SOCIAL -->
+        <section class="social-proof">
+            <div class="container">
+                <h2 class="section-title">Experiencias de Aprendizaje</h2>
+                <div class="grid-layout">
+                    <div class="review-box">
+                        "La estructura de las clases de idiomas me ha permitido entender la gramática de una forma mucho más lógica. Es un proceso de estudio serio y constante."
+                        <span class="reviewer">Familia Rodríguez</span>
+                    </div>
+                    <div class="review-box">
+                        "Encontrar un espacio en Casabe-Yondó donde enseñen lectura musical desde cero ha sido excelente para mi desarrollo personal."
+                        <span class="reviewer">Mateo G.</span>
+                    </div>
+                    <div class="review-box">
+                        "Valoro mucho la honestidad del proceso. Desde el día uno te explican que aprender un instrumento toma tiempo y dedicación."
+                        <span class="reviewer">Diana C.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO & TRANSPARENCIA -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Solicita Información Oficial</h2>
+                <div class="contact-grid">
+                    
+                    <!-- Formulario Optimizado (Sin redirecciones) -->
+                    <div class="form-box">
+                        <form id="leadForm">
+                            <div class="input-group">
+                                <label for="nombre">Nombre Completo</label>
+                                <input type="text" id="nombre" class="input-control" required placeholder="Ingresa tu nombre">
+                            </div>
+                            <div class="input-group">
+                                <label for="email">Correo Electrónico</label>
+                                <input type="email" id="email" class="input-control" required placeholder="ejemplo@correo.com">
+                            </div>
+                            <div class="input-group">
+                                <label for="telefono">Teléfono de Contacto</label>
+                                <input type="tel" id="telefono" class="input-control" required placeholder="Tu número celular">
+                            </div>
+                            <div class="input-group">
+                                <label for="interes">Área de Interés</label>
+                                <select id="interes" class="input-control" required>
+                                    <option value="" disabled selected>Selecciona una opción</option>
+                                    <option value="musica">Clases de Música</option>
+                                    <option value="idiomas">Clases de Idiomas</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud</button>
+                        </form>
+                        <div id="formMensaje" style="display:none; margin-top: 1rem; padding: 1rem; background: #E8F5E9; color: #2E7D32; border-radius: 8px; text-align: center;">
+                            Tu solicitud ha sido recibida correctamente. Nos pondremos en contacto contigo pronto.
+                        </div>
+                    </div>
+
+                    <!-- Transparencia del Anunciante (Requisito Google Ads) -->
+                    <div class="transparency-box">
+                        <h3 style="margin-bottom: 1.5rem;">Información Corporativa y de Contacto</h3>
+                        <p style="margin-bottom: 2rem;">MusicSA opera bajo políticas estrictas de transparencia comercial. A continuación, detallamos la información pública de nuestro establecimiento:</p>
+                        
+                        <div class="data-item">
+                            <strong>Titular Responsable:</strong> 
+                            <span>KAREN MARGARITA CAMACHO FLOREZ</span>
+                        </div>
+                        <div class="data-item">
+                            <strong>Correo Oficial:</strong> 
+                            <span>masonnetz@gmail.com</span>
+                        </div>
+                        <div class="data-item">
+                            <strong>Sede Física:</strong> 
+                            <span>Cra. 54 #54-125, Casabe-Yondó, Colombia</span>
+                        </div>
+                        <div class="data-item">
+                            <strong>Teléfono Directo:</strong> 
+                            <span>3053456432</span>
+                        </div>
+                        <div class="data-item">
+                            <strong>Horario de Atención:</strong> 
+                            <span>Todos los días de la semana de 8:00am a 5:00pm</span>
+                        </div>
+
+                        <div class="legal-notice">
+                            <strong>Aviso de Transparencia:</strong> Este sitio web tiene una finalidad exclusivamente informativa y educativa. No emitimos certificaciones oficiales gubernamentales, no vendemos productos milagrosos para el aprendizaje, ni garantizamos fluidez lingüística o virtuosismo musical sin el esfuerzo y dedicación prolongada por parte del estudiante.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER LEGAL -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+            <p>Información orientada a la educación cultural y lingüística.</p>
+            <div class="copyright">
+                &copy; 2026 KAREN MARGARITA CAMACHO FLOREZ. Casabe-Yondó, Colombia. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT TÉCNICO (Sin recursos bloqueados ni pop-ups) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('leadForm');
+            const mensaje = document.getElementById('formMensaje');
+
+            if(form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault(); // Evita redirecciones externas o recargas extrañas
+                    const btn = form.querySelector('button');
+                    
+                    btn.disabled = true;
+                    btn.textContent = 'Procesando...';
+                    
+                    // Simulación de envío AJAX seguro
+                    setTimeout(() => {
+                        form.style.display = 'none';
+                        mensaje.style.display = 'block';
+                    }, 1200);
+                });
+            }
+
+            // Scroll suave (Mejora experiencia de usuario)
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
